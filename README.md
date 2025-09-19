@@ -55,18 +55,5 @@ weather-app/
   - Forecast: `https://api.open-meteo.com/v1/forecast`
 - Request includes `current_weather=true` and daily fields for weather code, min/max temp, sunrise/sunset.
 
-## Common Pitfalls
-- Field names from Open‑Meteo are camel-ish, e.g. `weathercode`, `windspeed`, `winddirection` (not snake_case).
-- Typos like `descripton` will render as `undefined`. Use `description`.
-- Always guard against missing data. Check arrays exist before indexing.
-
-## Development Notes
-- The project started as a blank Webpack template; you can build the app incrementally.
-- If you add weather icons, consider dynamic `import()` so Webpack bundles only what’s needed.
-- Use DevTools Network throttling to test the loading state.
-
-## Deployment
-You can deploy the static build to any static host (e.g., GitHub Pages, Netlify, Vercel). For a production build, you may add a build script and configure Webpack for production mode.
-
 ## License
 MIT
