@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+<script defer src="main.js"></script></head>
+<body>
+    <header class="app_header">
+        <h1>Weather</h1>
+    </header>
+
+    <!-- search form -->
+    <form id="locationForm" class="location_form" autocomplete="off">
+        <label for="localInput">Enter location</label>
+        <input type="text" id="locationInput" name="location" placeholder="e.g. Nairobi" required>
+        <button type="submit">Get weather</button>
+    </form>
+
+    <!-- loading indicator -->
+    <div id="loading" class="loading" hidden>loading...</div>
+
+    <!-- results container -->
+     <main id="results" class="results">
+        <!-- weather data will be injected here by js -->
+     </main>
+</body>
+</html>
